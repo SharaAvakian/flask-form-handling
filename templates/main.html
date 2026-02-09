@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+
+<body class="bg-light">
+
+<!-- Responsive Bootstrap Container -->
+<div class="container my-5 p-4 bg-white rounded shadow-lg">
+    <h1 class="display-4 text-center mb-4">{{word}}</h1>
+    <!-- Content goes here -->
+    <form action="{{url_for('contact')}}" method="POST" >
+        <label>Name</label>
+        <input type="text" placeholder="name" name="name">
+        <label>Password</label>
+        <input type="text" placeholder="password" name = "password">
+        <button type="submit" value="submit">Ok</button>
+    </form>
+
+
+
+
+
+    <div class="content">
+        <!-- You can add paragraphs, images, lists, buttons, etc. here -->
+        <p class="lead text-center">Write anything here and it will look awesome!</p>
+    </div>
+</div>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
